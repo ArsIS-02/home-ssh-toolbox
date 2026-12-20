@@ -82,6 +82,12 @@ chmod +x linux/ssh-home-toolbox.sh
 
 **Важно:** файл должен быть сохранён в UTF-8 без BOM. Если при первом запуске увидели кракозябры — откройте файл в VS Code, в правом нижнем углу кликните на `UTF-8 with BOM` → «Save with Encoding» → `UTF-8`.
 
+## Проверка
+
+Синтаксис Linux-сценария проверен через `bash -n`; Windows CMD присутствует в репозитории. Запуск Windows-версии на macOS не выполнялся.
+
+![Проверка файлов home-ssh-toolbox](docs/screenshots/syntax-check.png)
+
 ## Использование
 
 ### Linux — главное меню
